@@ -11,7 +11,7 @@ Un assistente che programma e lavora sul tuo PC, con l'intelligenza artificiale 
 
 ## Fatto in Rust
 
-Lonk code è scritto in [Rust](https://www.rust-lang.org/it), un linguaggio moderno pensato per programmi veloci e affidabili. In pratica:
+Lonk code è scritto in [Rust](https://www.rust-lang.org), un linguaggio moderno pensato per programmi veloci e affidabili. In pratica:
 
 - **Un solo file.** Ogni programma pesa meno di 7 MB e contiene già tutto il suo codice: niente installazione, niente Python o Node.js da aggiungere.
 - **Si apre in fretta.** Rust diventa codice eseguito direttamente dal processore, senza un interprete da avviare prima. La versione nel terminale parte praticamente all'istante.
