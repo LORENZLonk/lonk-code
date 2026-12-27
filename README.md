@@ -4,23 +4,10 @@
 
 Un assistente che programma e lavora sul tuo PC, con l'intelligenza artificiale **Lonk 0.1**. Scritto in **Rust**, per Windows 10, Windows 11 e Linux, a 64 bit: ogni programma è un solo file.
 
-![Lonk code mentre corregge un file](immagini/app.png)
-
 - **Lonk code**: l'app con la finestra, con chat, file, editor e confronto delle modifiche.
 - **Lonk code lite**: la stessa cosa nel terminale.
 
-## Fatto in Rust
-
-Lonk code è scritto in [Rust](https://www.rust-lang.org), un linguaggio moderno pensato per programmi veloci e affidabili. In pratica:
-
-- **Un solo file.** Ogni programma pesa meno di 7 MB e contiene già tutto il suo codice: niente installazione, niente Python o Node.js da aggiungere.
-- **Si apre in fretta.** Rust diventa codice eseguito direttamente dal processore, senza un interprete da avviare prima. La versione nel terminale parte praticamente all'istante.
-- **Più solido.** Rust controlla il codice già mentre viene compilato ed evita molti degli errori di memoria che fanno bloccare i programmi.
-- **Lo stesso motore ovunque.** App e terminale, su Windows e Linux, usano lo stesso codice per agente, strumenti e cronologia.
-
-L'interfaccia dell'app è una pagina web mostrata in una finestra propria, con il motore web già presente nel sistema: per questo non deve portarsi dietro un browser intero.
-
-## Come si usa
+## Scarica
 
 1. Scarica lo zip per il tuo sistema ed estrailo:
 
@@ -31,6 +18,8 @@ L'interfaccia dell'app è una pagina web mostrata in una finestra propria, con i
 
 2. Apri `LonkCode` oppure `LonkCodeLite`. Su Windows, se compare l'avviso sull'autore sconosciuto: *Ulteriori informazioni*, *Esegui comunque*. Il programma non ha una firma digitale.
 3. Collega il tuo account Google, come spiegato qui sotto.
+
+![Lonk code mentre corregge un file](immagini/app.png)
 
 ## Primo avvio: accedere con Google
 
@@ -55,6 +44,17 @@ Quando compare *Account collegato* puoi iniziare. Non dare la chiave a nessuno.
 ## Comandi
 
 Comandi e scorciatoie sono nel `LEGGIMI.txt` dentro lo zip.
+
+## Fatto in Rust
+
+Lonk code è scritto in [Rust](https://www.rust-lang.org), un linguaggio moderno pensato per programmi veloci e affidabili. In pratica:
+
+- **Un solo file.** Ogni programma pesa meno di 7 MB e contiene già tutto il suo codice: niente installazione, niente Python o Node.js da aggiungere.
+- **Si apre in fretta.** Rust diventa codice eseguito direttamente dal processore, senza un interprete da avviare prima. La versione nel terminale parte praticamente all'istante.
+- **Più solido.** Rust controlla il codice già mentre viene compilato ed evita molti degli errori di memoria che fanno bloccare i programmi.
+- **Lo stesso motore ovunque.** App e terminale, su Windows e Linux, usano lo stesso codice per agente, strumenti e cronologia.
+
+L'interfaccia dell'app è una pagina web mostrata in una finestra propria, con il motore web già presente nel sistema: per questo non deve portarsi dietro un browser intero.
 
 ## Da sapere
 
