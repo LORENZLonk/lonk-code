@@ -2,12 +2,23 @@
 
 # Lonk code
 
-Un assistente che programma e lavora sul tuo PC, con l'intelligenza artificiale **Lonk 0.1**. Per Windows 10, Windows 11 e Linux, a 64 bit: ogni programma è un solo file.
+Un assistente che programma e lavora sul tuo PC, con l'intelligenza artificiale **Lonk 0.1**. Scritto in **Rust**, per Windows 10, Windows 11 e Linux, a 64 bit: ogni programma è un solo file.
 
 ![Lonk code mentre corregge un file](immagini/app.png)
 
 - **Lonk code**: l'app con la finestra, con chat, file, editor e confronto delle modifiche.
 - **Lonk code lite**: la stessa cosa nel terminale.
+
+## Fatto in Rust
+
+Lonk code è scritto in [Rust](https://www.rust-lang.org/it), un linguaggio moderno pensato per programmi veloci e affidabili. In pratica:
+
+- **Un solo file.** Ogni programma pesa meno di 7 MB e contiene già tutto il suo codice: niente installazione, niente Python o Node.js da aggiungere.
+- **Si apre in fretta.** Rust diventa codice eseguito direttamente dal processore, senza un interprete da avviare prima. La versione nel terminale parte praticamente all'istante.
+- **Più solido.** Rust controlla il codice già mentre viene compilato ed evita molti degli errori di memoria che fanno bloccare i programmi.
+- **Lo stesso motore ovunque.** App e terminale, su Windows e Linux, usano lo stesso codice per agente, strumenti e cronologia.
+
+L'interfaccia dell'app è una pagina web mostrata in una finestra propria, con il motore web già presente nel sistema: per questo non deve portarsi dietro un browser intero.
 
 ## Come si usa
 
